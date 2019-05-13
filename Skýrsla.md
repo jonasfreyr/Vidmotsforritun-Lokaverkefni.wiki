@@ -1,6 +1,6 @@
 **Hlutir**:
-* Raspberry Pi 3B plús Skemmdur
-* Raspberry Pi 3B plús
+* Raspberry Pi 3B plús (Skemmdur)
+* Raspberry Pi 3B plús (Nýr)
 * Arduino Uno og einn Micro
 * Arduino Tvo micro einn er bilaður
 * Arduino nano en neitaði að virka en fengum hann bara lánaða frá strákunum.
