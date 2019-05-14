@@ -17,7 +17,7 @@
 
 * Stal hönnun fyrir raspberry pi og joystickin sjálf <br>
 [Raspberry Pi](https://www.thingiverse.com/thing:3334415)<br>
-[Joystick Case](https://www.thingiverse.com/thing:1162200)
+[Joystick Case](https://www.thingiverse.com/thing:1162200)<br>
 **Áætlun**
 * Planið var að gera leikjatölvu með sýn eiginn controllera sem myndi spila pygame leiki. Controllerarnir myndu vera þráðlausir.
 **Challenge:**
