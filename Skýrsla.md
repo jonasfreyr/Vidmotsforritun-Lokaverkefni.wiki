@@ -19,6 +19,9 @@
 [Raspberry Pi](https://www.thingiverse.com/thing:3334415)<br>
 [Joystick Case](https://www.thingiverse.com/thing:1162200)<br><br>
 
+**Video**
+<video src="Virkni.MOV" width="320" height="200" controls preload></video><br><br>
+
 **Áætlun**
 * Planið var að gera leikjatölvu með sýn eiginn controllera sem myndi spila pygame<br> leiki. Controllerarnir myndu vera þráðlausir.<br><br>
 
