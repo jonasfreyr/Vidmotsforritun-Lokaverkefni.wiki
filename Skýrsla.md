@@ -20,7 +20,7 @@
 [Joystick Case](https://www.thingiverse.com/thing:1162200)<br><br>
 
 **Video**
-<video src="Virkni.MOV" width="320" height="200" controls preload></video><br><br>
+* [Virkni](https://www.youtube.com/watch?v=G9LhMnZ2Ewo&feature=youtu.be&fbclid=IwAR1NMmmJrpxzQMmDF3tQaPbHNuVmcIyno-rcZj0tCGFCcF7us5GXq5V4ki0)<br><br>
 
 **Áætlun**
 * Planið var að gera leikjatölvu með sýn eiginn controllera sem myndi spila pygame<br> leiki. Controllerarnir myndu vera þráðlausir.<br><br>
